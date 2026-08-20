@@ -42,7 +42,7 @@
         "source": "git-subdir",
         "url": "https://github.com/hauxir/ninja-slushi-skill.git",
         "path": ".claude",
-        "ref": "main"
+        "ref": "master"
       },
       "category": "productivity",
       "homepage": "https://github.com/hauxir/ninja-slushi-skill"
