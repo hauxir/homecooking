@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "cooking",
-  "description": "Kitchen and grocery plugins for Iceland — Krónan, Bónus, Vínbúðin, meal planning, and the Ninja Slushi guide",
+  "description": "Kitchen and grocery plugins for Iceland — Krónan, Bónus, Vínbúðin, meal planning, kitchen appliances, and the Ninja Slushi guide",
   "owner": {
     "name": "Haukur Rosinkranz",
     "email": "hauxir@gmail.com"
@@ -32,6 +32,12 @@
       "name": "meal-planning",
       "description": "Plan meals and turn recipes into a real shopping run — price-compare Bónus vs Krónan, build the Krónan cart, and pair drinks from Vínbúðin.",
       "source": "./plugins/meal-planning",
+      "category": "productivity"
+    },
+    {
+      "name": "appliances",
+      "description": "Operating guide for this household's cooking kit — MATMÄSSIG induction hob, EFTERSMAK oven, Enders eFLOW electric grill, Wilfa rice cooker, Weber iGrill thermometer, and VARDAGEN carbon steel pan: controls, codes, settings, cooking tables, cleaning, and spares.",
+      "source": "./plugins/appliances",
       "category": "productivity"
     },
     {

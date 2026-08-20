@@ -1,0 +1,8 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "appliances",
+  "version": "0.1.0",
+  "description": "Operating guide for the kitchen appliances in this household — controls, display codes, limits, cleaning, and troubleshooting, one reference per appliance.",
+  "author": { "name": "Haukur Rosinkranz", "email": "hauxir@gmail.com" },
+  "keywords": ["appliances", "kitchen", "induction", "hob", "manuals"]
+}

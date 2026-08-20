@@ -28,6 +28,7 @@ claude plugin update kronan
 | `kronan` | Search, cart, lists, Skundalisti notes, orders, purchase stats | [arnif/kronan-cli](https://github.com/arnif/kronan-cli) |
 | `bonus` | Prices, products, stores, weekly offers | [hauxir/bonus-cli](https://github.com/hauxir/bonus-cli) |
 | `vinbudin` | Wine/beer/spirits: price, ABV, per-store stock, value ranking | [hauxir/vinbudin-cli](https://github.com/hauxir/vinbudin-cli) |
+| `appliances` | MATMÄSSIG hob, EFTERSMAK oven, Enders grill, Wilfa rice cooker, iGrill thermometer, VARDAGEN pan | (no CLI — distilled manuals) |
 | `ninja-slushi` | Ninja Slushi presets, texture, sugar/alcohol limits, recipes | [hauxir/ninja-slushi-skill](https://github.com/hauxir/ninja-slushi-skill) (referenced, not vendored) |
 
 `ninja-slushi` lives in its own repo and is pulled in by reference — the
