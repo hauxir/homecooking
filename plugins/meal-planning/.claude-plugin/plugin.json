@@ -1,0 +1,8 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "meal-planning",
+  "version": "0.1.0",
+  "description": "Plan meals and turn recipes into a real shopping run — price-compare Bónus vs Krónan, build the Krónan cart, and pair drinks from Vínbúðin.",
+  "author": { "name": "Haukur Rosinkranz", "email": "hauxir@gmail.com" },
+  "keywords": ["cooking", "meal-planning", "recipes", "iceland"]
+}

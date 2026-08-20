@@ -1,0 +1,9 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "bonus",
+  "version": "0.1.0",
+  "description": "Look up Bónus prices, products, stores, and current offers from Claude via bonus-cli.",
+  "author": { "name": "Haukur Rosinkranz", "email": "hauxir@gmail.com" },
+  "homepage": "https://github.com/hauxir/bonus-cli",
+  "keywords": ["iceland", "grocery", "bonus", "prices"]
+}

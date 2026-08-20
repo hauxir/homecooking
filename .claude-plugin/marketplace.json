@@ -1,0 +1,51 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "cooking",
+  "description": "Kitchen and grocery plugins for Iceland — Krónan, Bónus, Vínbúðin, meal planning, and the Ninja Slushi guide",
+  "owner": {
+    "name": "Haukur Rosinkranz",
+    "email": "hauxir@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "kronan",
+      "description": "Shop at Krónan from Claude — search products, manage the cart, product lists, shopping notes, orders, and purchase stats via kronan-cli.",
+      "source": "./plugins/kronan",
+      "category": "productivity",
+      "homepage": "https://github.com/arnif/kronan-cli"
+    },
+    {
+      "name": "bonus",
+      "description": "Look up Bónus prices, products, stores, and current offers from Claude via bonus-cli.",
+      "source": "./plugins/bonus",
+      "category": "productivity",
+      "homepage": "https://github.com/hauxir/bonus-cli"
+    },
+    {
+      "name": "vinbudin",
+      "description": "Search Vínbúðin for wine, beer, and spirits — prices, ABV, per-store stock, and value ranking via vinbudin-cli.",
+      "source": "./plugins/vinbudin",
+      "category": "productivity",
+      "homepage": "https://github.com/hauxir/vinbudin-cli"
+    },
+    {
+      "name": "meal-planning",
+      "description": "Plan meals and turn recipes into a real shopping run — price-compare Bónus vs Krónan, build the Krónan cart, and pair drinks from Vínbúðin.",
+      "source": "./plugins/meal-planning",
+      "category": "productivity"
+    },
+    {
+      "name": "ninja-slushi",
+      "description": "Operating guide for the Ninja Slushi frozen drink maker — presets, texture, sugar and alcohol limits, recipes, cleaning, and troubleshooting.",
+      "author": { "name": "Haukur Rosinkranz" },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/hauxir/ninja-slushi-skill.git",
+        "path": ".claude",
+        "ref": "main"
+      },
+      "category": "productivity",
+      "homepage": "https://github.com/hauxir/ninja-slushi-skill"
+    }
+  ]
+}

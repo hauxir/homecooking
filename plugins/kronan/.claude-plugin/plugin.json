@@ -1,0 +1,9 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "kronan",
+  "version": "0.1.0",
+  "description": "Shop at Krónan from Claude — search products, manage the cart, product lists, shopping notes, orders, and purchase stats via kronan-cli.",
+  "author": { "name": "Haukur Rosinkranz", "email": "hauxir@gmail.com" },
+  "homepage": "https://github.com/arnif/kronan-cli",
+  "keywords": ["iceland", "grocery", "kronan", "shopping"]
+}

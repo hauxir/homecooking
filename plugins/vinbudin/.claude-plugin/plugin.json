@@ -1,0 +1,9 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "vinbudin",
+  "version": "0.1.0",
+  "description": "Search Vínbúðin for wine, beer, and spirits — prices, ABV, per-store stock, and value ranking via vinbudin-cli.",
+  "author": { "name": "Haukur Rosinkranz", "email": "hauxir@gmail.com" },
+  "homepage": "https://github.com/hauxir/vinbudin-cli",
+  "keywords": ["iceland", "wine", "beer", "vinbudin", "atvr"]
+}
