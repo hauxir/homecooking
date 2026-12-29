@@ -6,7 +6,8 @@ description: >
   and pair a drink from Vínbúðin. Use when the user asks what to cook, wants a
   weekly meal plan, wants a recipe converted into a shopping list or cart, asks
   what a whole meal will cost, or wants a wine/beer pairing.
-  Triggers: "what should I cook", "meal plan", "matseðill vikunnar", "shopping
+  Also holds the household's saved recipes (kalkúnaskip with port cream sauce).
+  Triggers: "kalkúnaskip", "turkey", "saved recipe", "what should I cook", "meal plan", "matseðill vikunnar", "shopping
   list for this recipe", "what wine goes with".
 ---
 
@@ -53,6 +54,15 @@ installed — degrade gracefully and say so if one is missing.
 - **Respect the shape of the week.** A five-night plan where every meal needs
   90 minutes is a plan that gets abandoned on Tuesday. Reuse ingredients across
   nights so nothing is bought for a single tablespoon.
+
+## Saved recipes
+
+Read the file before answering about a dish that's listed here, and record how
+it turned out when the user says.
+
+| Recipe | Reference |
+|---|---|
+| Kalkúnaskip with port cream sauce, plus turkey breast notes | [references/kalkunaskip.md](references/kalkunaskip.md) |
 
 ## Adjacent
 
