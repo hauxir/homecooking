@@ -36,7 +36,7 @@
     },
     {
       "name": "appliances",
-      "description": "Operating guide for this household's cooking kit — MATMÄSSIG induction hob, EFTERSMAK oven, Enders eFLOW electric grill, Wilfa rice cooker, Weber iGrill thermometer, and VARDAGEN carbon steel pan: controls, codes, settings, cooking tables, cleaning, and spares.",
+      "description": "Operating guide for this household's kitchen kit — MATMÄSSIG induction hob, EFTERSMAK oven, Enders eFLOW electric grill, Wilfa rice cooker, Weber iGrill thermometer, VARDAGEN carbon steel pan, and SKINANDE dishwasher: controls, codes, settings, cooking tables, cleaning, and spares.",
       "source": "./plugins/appliances",
       "category": "productivity"
     },

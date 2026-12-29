@@ -1,15 +1,17 @@
 ---
 name: appliances
 description: >
-  Operate the cooking kit in this household — the MATMÄSSIG 4-zone induction hob,
+  Operate the kitchen kit in this household — the MATMÄSSIG 4-zone induction hob,
   the IKEA EFTERSMAK built-in oven, the Enders eFLOW PRO 2 TURBO electric grill,
-  the Wilfa rice cooker, the VARDAGEN carbon steel pan, and the iGrill thermometer. Use when the user asks how to run a function
+  the Wilfa rice cooker, the VARDAGEN carbon steel pan, the iGrill thermometer,
+  and the IKEA SKINANDE dishwasher. Use when the user asks how to run a function
   (booster, turbo zone, timer, pause, child lock, duration/end, eco fan), what
   heat setting, oven temperature and shelf, or grill band a dish wants, why a code
-  is showing (F, E3, E4, E8, H, L, SAFE), why the oven won't heat, which pan fits
+  is showing (F, E3, E4, E8, H, L, SAFE, i10, i20, i30), why the oven won't heat, which pan fits
   which zone, how to cook rice or hold it warm, what a Smart LED colour or probe
-  alarm means, how to season or rescue the carbon steel pan, or how to clean any
-  of them. Triggers: "helluborð", "hellan", "ofninn", "grillið", "induction hob",
+  alarm means, how to season or rescue the carbon steel pan, which dishwasher
+  programme to run, what can go in the dishwasher, why dishes come out wet or
+  streaky, or how to clean any of them. Triggers: "helluborð", "hellan", "ofninn", "grillið", "uppþvottavélin", "dishwasher", "induction hob",
   "what heat setting", "what temperature", "error code", "child lock", "booster",
   "season the pan".
 ---
@@ -30,6 +32,7 @@ at them is how people get told to do the wrong thing to a hot appliance.
 | Wilfa INARI RC-5S rice cooker | [references/wilfa-inari-rc-5s-rice-cooker.md](references/wilfa-inari-rc-5s-rice-cooker.md) |
 | IKEA VARDAGEN carbon steel frying pan (904.380.11, 28.5 cm) | [references/vardagen-carbon-steel-frying-pan.md](references/vardagen-carbon-steel-frying-pan.md) |
 | Weber iGrill Mini Bluetooth meat thermometer | [references/weber-igrill-mini-thermometer.md](references/weber-igrill-mini-thermometer.md) |
+| IKEA SKINANDE integrated dishwasher (manual AA-1402782-3, 12 place settings) | [references/ikea-skinande-dishwasher.md](references/ikea-skinande-dishwasher.md) |
 
 Cookware gets a reference too when it needs real technique — the carbon steel pan
 has to be seasoned and maintained, and it's the cookware the hob's zone rules
