@@ -146,6 +146,39 @@ turn vibrate-only off.
   wakes at roughly **1.5 m**, based on Bluetooth signal strength, so walls and
   floors change the real distances.
 
+## Reading it without the app
+
+[`scripts/igrill_server.py`](../scripts/igrill_server.py) connects to the
+thermometer over Bluetooth from the Mac and serves the probe as JSON, so a cook
+can be followed from here instead of from the phone.
+
+Check whether it is already running before starting it:
+
+```sh
+curl -s localhost:8765/status          # always 200 if the bridge is up
+scripts/igrill_server.py               # start it (leave it running in the background)
+```
+
+| Endpoint | Returns |
+|---|---|
+| `GET /temperature` | Latest reading: `celsius`, `fahrenheit`, `probe_connected`, `battery_percent`, `age_seconds`. 503 if there is no fresh reading |
+| `GET /history` | Every reading since the bridge started (time and °C, one every 5 s, last 2000) — use it for rate of climb and time-to-target |
+| `GET /health` | 200 while a fresh reading exists, else 503 |
+| `GET /status` | Connection state and the last error |
+
+`scripts/igrill_server.py --once` prints a single reading and exits, for a spot
+check when the bridge isn't running.
+
+**The iGrill accepts one Bluetooth connection at a time.** A phone that has been
+paired through the Weber app grabs it back on its own, even with the app closed,
+and then the bridge reports "no iGrill found". Turn Bluetooth off on the phone in
+Settings; the LED goes from solid to flashing blue and the bridge connects within
+a few seconds. The reverse also holds: the Weber app can't see the thermometer
+while the bridge has it.
+
+Readings are whole degrees. The history lives in memory and is lost when the
+bridge stops.
+
 ## Troubleshooting
 
 **It won't turn on.** New unit: the plastic tab is still in the battery
